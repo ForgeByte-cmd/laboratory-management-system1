@@ -1,0 +1,1 @@
+{"name":"laboratory-management-system","version":"1.0.0","description":"Laboratory Management System: Node.js backend, SQLite database, web frontend","main":"server.js","scripts":{"start":"node server.js","test":"node test.js"},"engines":{"node":">=22.13"},"license":"MIT"}
